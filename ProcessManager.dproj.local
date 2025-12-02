@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.360,C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\uCpuAndRAM_Usage.pas=C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.385,=C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.092,=C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.227,C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\Unit1.pas=C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\ProcessMonitor2.pas</Transaction>
+    <Transaction>2025-11-27 14:07:33.357,=C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\Unit1.pas</Transaction>
+    <Transaction>2025-11-27 14:07:52.091,C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\BaseBoardInfo.pas=C:\Users\yls\Desktop\应用管理平台#\Delphi开发进程管理工具\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
